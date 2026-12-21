@@ -39,13 +39,17 @@ func main() {
 				if karcis == "y" {
 					denda = true
 					total = total + 20000
-				} else {
+				} else if karcis == "n" {
 					denda = false
+				} else {
+					fmt.Println("Error: input karcis tidak valid.")
 				}
 
-				fmt.Printf("Total biaya parkir mobil: Rp %.0f\n", total)
-				if denda {
-					fmt.Println("(Termasuk denda karcis hilang Rp 20000)")
+				if karcis == "y" || karcis == "n" {
+					fmt.Printf("Total biaya parkir mobil: Rp %.0f\n", total)
+					if denda {
+						fmt.Println("(Termasuk denda karcis hilang Rp 20000)")
+					}
 				}
 			}
 		}
@@ -78,13 +82,17 @@ func main() {
 				if karcis == "y" {
 					denda = true
 					total = total + 20000
-				} else {
+				} else if karcis == "n" {
 					denda = false
+				} else {
+					fmt.Println("Error: input karcis tidak valid.")
 				}
 
-				fmt.Printf("Total biaya parkir motor: Rp %.0f\n", total)
-				if denda {
-					fmt.Println("(Termasuk denda karcis hilang Rp 20000)")
+				if karcis == "y" || karcis == "n" {
+					fmt.Printf("Total biaya parkir motor: Rp %.0f\n", total)
+					if denda {
+						fmt.Println("(Termasuk denda karcis hilang Rp 20000)")
+					}
 				}
 			}
 		}
